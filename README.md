@@ -1,13 +1,14 @@
-## Hello, I am Aaron.
+## Hello, I'm Aaron 
 
-3rd year **Data Science** student at **DCU**.
+I'm a third year **Data Science student at Dublin City University (DCU)**.
 
-Interested in statistics and using data analytics to problem solve.
+I'm particularly interested in statistics and using data analytics to solve real world problems.
 
-Focused on improving my machine learning skills.
+Currently focused on developing my machine learning skills and applying them to practical projects.
 
-My projects will follow my passions so mainly pharmaceutical or insurance based. 
+My projects will reflect my interests, particularly:
+- 💊 **Pharmaceutical Analytics**
+- 📊 **Insurance & Risk Analytics**
+- ⚽ **Sports Analytics** - although my data driven solutions may be a little biased in this area!
 
-Sport analytics, although my data solutions may be biased, only in this field.
-
-Check out my [LinkedIn](www.linkedin.com/in/ahunt25)
+Check out my [LinkedIn](https://www.linkedin.com/in/ahunt25/).
